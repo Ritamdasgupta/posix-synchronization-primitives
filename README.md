@@ -2,7 +2,7 @@
 
 Three C programs that exercise pthread synchronization through a bounded producer-consumer queue and reader-writer locks with different fairness policies.
 
-> **Academic provenance:** Originally developed as undergraduate coursework for MTL458 Operating Systems at IIT Delhi. This repository was documented, tested, and published with the other course projects in August 2026 as a portfolio archive; its GitHub publication date is not the original implementation date.
+> **Academic provenance:** Originally developed as undergraduate coursework for MTL458 Operating Systems at IIT Delhi under Prof. Ashutosh Rai. This repository was documented, tested, and published with the other course projects in August 2026 as a portfolio archive; its GitHub publication date is not the original implementation date.
 
 ## Implementations
 
